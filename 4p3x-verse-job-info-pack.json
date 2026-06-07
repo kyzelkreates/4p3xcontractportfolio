@@ -1,0 +1,73 @@
+{
+  "portfolio": "4P3X Verse\u2122 Hire / Contract Portfolio",
+  "createdBy": "Kyzel Kreates\u2122",
+  "poweredBy": "4P3X Intelligent AI\u2122",
+  "positioning": "Job, contract, grant, investor and partnership-ready proof of AI-assisted product building.",
+  "skills": [
+    "AI-assisted development",
+    "PWA architecture",
+    "dashboard design",
+    "modular refactoring",
+    "prompt engineering",
+    "documentation",
+    "grant/investor/business planning",
+    "safe API configuration"
+  ],
+  "liveProjects": [
+    {
+      "name": "Base Core Refactorable Project",
+      "url": "https://basev0.vercel.app/",
+      "description": "Original fully working reusable base architecture."
+    },
+    {
+      "name": "TherapyLink\u2122",
+      "url": "https://therapylinkos.vercel.app/4p3x_carelink/ap3x/demo/index.html",
+      "description": "Care/support refactor showing dashboard and guided support logic."
+    },
+    {
+      "name": "AutoSkill OS\u2122",
+      "url": "https://autoskillos.vercel.app/ap3x/demo/index.html",
+      "description": "Skills, training and progression system demonstration."
+    },
+    {
+      "name": "Big V\u2019s Best Routes Fleet OS\u2122",
+      "url": "https://bigvsfleetos.vercel.app/",
+      "description": "Safety-first route/fleet dashboard and PWA concept."
+    },
+    {
+      "name": "ResponseLink OS\u2122",
+      "url": "https://responselinkosv1.vercel.app/",
+      "description": "Community welfare and responder coordination refactor."
+    },
+    {
+      "name": "CareerLink OS\u2122",
+      "url": "https://4p3xaiclos.vercel.app/",
+      "description": "Career support, job pathway and skills guidance system."
+    },
+    {
+      "name": "Recharge Burnout Recovery\u2122",
+      "url": "https://burnout-mh.vercel.app/ap3x/companion/index.html",
+      "description": "Wellbeing companion and recovery support PWA."
+    },
+    {
+      "name": "Four Paws Training and Enrichment Academy\u2122",
+      "url": "https://fourpawsdemo.vercel.app/ap3x/demo/index.html#deploy",
+      "description": "Training academy / LMS style refactor."
+    },
+    {
+      "name": "Quantum Compliance OS\u2122",
+      "url": "https://4p3xaiqc.netlify.app/",
+      "description": "Compliance, evidence and audit-oriented dashboard concept."
+    },
+    {
+      "name": "TrustSheild OS\u2122",
+      "url": "https://4p3xaitsos.netlify.app/#/welcome",
+      "description": "Reputation and crisis monitoring product demonstration."
+    },
+    {
+      "name": "Kyzel Clarity\u2122",
+      "url": "https://4p3xkyzelclarityai.netlify.app/",
+      "description": "AI explainer and communication bridge created from a real need."
+    }
+  ]
+}

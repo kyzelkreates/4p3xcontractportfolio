@@ -1,0 +1,22 @@
+# 4P3X Verse™ — gitignore
+# SECURITY: Never commit real secrets to version control.
+
+# Real environment variables — NEVER commit
+.env
+.env.local
+.env.production
+.env.development
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
+
+# Node (if any tooling added)
+node_modules/

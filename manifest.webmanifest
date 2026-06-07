@@ -1,0 +1,26 @@
+{
+  "name": "4P3X Verse™ Hire / Contract Portfolio",
+  "short_name": "4P3X Hire",
+  "description": "Job and contract-ready portfolio for 4P3X Verse™ — Powered by 4P3X Intelligent AI™ — Created by Kyzel Kreates™. Live deployed AI-assisted product builds, PWA systems and modular architecture.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050509",
+  "theme_color": "#050509",
+  "categories": ["portfolio", "productivity"],
+  "icons": [
+    {
+      "src": "assets/4p3x-square-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/4p3x-square-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
